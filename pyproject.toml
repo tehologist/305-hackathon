@@ -1,0 +1,22 @@
+[project]
+name = "305-hackathon"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "customtkinter>=6.0.0",
+    "edgartools>=6.5.0",
+    "hf>=2.6.0",
+    "llama-cpp-python==0.2.90",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pdfkit>=1.0.0",
+    "pillow>=13.0.0",
+    "pyinstaller>=6.22.3",
+    "pyperclip>=1.11.0",
+    "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
+    "torchvision>=0.29.2",
+]
+
+[[tool.uv.index]]
+url = "https://abetlen.github.io/llama-cpp-python/whl/cpu"
